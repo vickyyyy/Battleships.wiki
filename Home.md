@@ -4,9 +4,9 @@
 ## Team 
 Game Title: BattleShips
 Team Members:
-1.Vicky Lim chong 
+1. Vicky Lim chong 
 2. Aylwin 
-3.Md Shahrior Shawon Prio 
+3. Md Shahrior Shawon Prio 
 
 ## Visual Statement
 For players who want to play a casual game during leisure time. 'Battleships' is an interactive and light PC game that allows player to interact and exercise their brain. Unlike other PC games, 'Battleships' does not require internet and can be installed and play with multiplayer across various platforms anytime and anywhere.
@@ -23,30 +23,17 @@ Hardware Requirements:
 3. Display
 
 ## Competitive Analysis
-Allow multiplayer
 Single player mode
 Score Board
 Rank Board
 Multiplayer over internet
 Interactive animation
 Multiplayer on same device
-
-## C# vs VB.NET
-C# and VB.NET are both primary Object-oriented programming languages used to program on the .NET Framework (A software framework developed by Microsoft). They are developed, managed, and supported by the same language development team at Microsoft. Eventually, they will be compiled to the same intermediate language (IL) and runs on the same .NET Framework runtime libraries.
-The primary differences between these two languages are:
-
-(1) Different syntax.
-(2) Implementation of interfaces.
-(3) Declaration, raising and handling of events.
-
-Apart from that, both languages can be convert to one another using syntax converter below.
-(1) Telerik Code Converter 
-http://converter.telerik.com
-(2) DeveloperFusion
-http://www.developerfusion.com/tools/convert/vb-to-csharp/
-(3) Convert .NET (Visual Studio plug-in)
-https://marketplace.visualstudio.com/items?itemName=fishcodelib.ConvertNETBasedonNET45
- 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 ## Overview
 The Battleships game is a classic arcade game, that first started by being a two player board game. In history of games, it's called the paper and pencil game, which dates back to the World War 1. Some gaming producers have introduced the game to the market as a pen and pencil game, then released to the market as a plastic board game by Milton Bradley in 1967.
