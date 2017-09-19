@@ -9,6 +9,7 @@ Every player puts the 5 delivers some place on their board. The boats must be se
 Once the speculating starts, the players may not move the boats. 
 
 The 5 ships are: Carrier (possesses 5 spaces), Battleship (4), Cruiser (3), Submarine (3), and Destroyer (2).
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/220px-Battleship_game_board.svg.png]]
 
 # Playing The Game: 
 
