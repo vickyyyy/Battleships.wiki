@@ -6,9 +6,14 @@ The protest of Battleship is to attempt and sink the majority of the other playe
 
 Every player puts the 5 delivers some place on their board. The boats must be set vertically or on a level plane. Inclining situation is not permitted. No piece of a ship may hang off the edge of the board. Boats may not cover each other. No boats might be put on another ship. 
 
-Once the speculating starts, the players may not move the boats. 
+Once the speculating starts, the players may not move the boats.
+
+[[https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/220px-Battleship_game_board.svg.png]]
+ 
 
 The 5 ships are: Carrier (possesses 5 spaces), Battleship (4), Cruiser (3), Submarine (3), and Destroyer (2).
+
+https://i1.wp.com/www.politicalgarbagechute.com/wp-content/uploads/2017/04/Trump_Battleship.jpg?resize=600%2C381
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/220px-Battleship_game_board.svg.png]]
 
 # Playing The Game: 
