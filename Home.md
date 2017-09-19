@@ -52,9 +52,7 @@ As soon as all of one player's ships have been sunk, the game ends.
 
 
 ## Game Screen and Flow
-[[wiki/image/test.jpg]]
-![](wiki/image/test.jpg)
-![](wiki/image/1.jpg)
+[[image/gameflow.png]]
 
 ## User Interface
 1. SplashScreen: This a screen when first entering the Game. This screen normally contains the photo of the game and logo of the game company.
