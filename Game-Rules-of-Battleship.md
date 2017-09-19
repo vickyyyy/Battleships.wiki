@@ -13,8 +13,8 @@ Once the speculating starts, the players may not move the boats.
 
 The 5 ships are: Carrier (possesses 5 spaces), Battleship (4), Cruiser (3), Submarine (3), and Destroyer (2).
 
-https://i1.wp.com/www.politicalgarbagechute.com/wp-content/uploads/2017/04/Trump_Battleship.jpg?resize=600%2C381
-[[https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Battleship_game_board.svg/220px-Battleship_game_board.svg.png]]
+[[https://i1.wp.com/www.politicalgarbagechute.com/wp-content/uploads/2017/04/Trump_Battleship.jpg?resize=600%2C381]]
+
 
 # Playing The Game: 
 
