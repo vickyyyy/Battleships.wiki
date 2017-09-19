@@ -2,9 +2,9 @@
 **01-team05**
 
 Group members:
-1. Name  : Vicky Lim Chung Yin 
-   ID    : 100065232
-   Email : 100065232@students.swinburne.edu.my
-   
+* Name  : Vicky Lim Chung Yin 
+* ID    : 100065232
+* Email : 100065232@students.swinburne.edu.my
+
    
 
