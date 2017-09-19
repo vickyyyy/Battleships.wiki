@@ -8,21 +8,21 @@ Team Members:
 2. Aylwin 
 3.Md Shahrior Shawon Prio 
 
-##Visual Statement
+## Visual Statement
 For players who want to play a casual game during leisure time. 'Battleships' is an interactive and light PC game that allows player to interact and exercise their brain. Unlike other PC games, 'Battleships' does not require internet and can be installed and play with multiplayer across various platforms anytime and anywhere.
 
-##Technical Requirements
+## Technical Requirements
 The game is compatible with:
-(1) Windows
-(2) Mac OS
-(3) Linux
+1. Windows
+2. Mac OS
+3. Linux
 
 Hardware Requirements:
-(1) Keyboard (minimum 640*480)
-(2) Mouse
-(3) Display
+1. Keyboard (minimum 640*480)
+2. Mouse
+3. Display
 
-##Competitive Analysis
+## Competitive Analysis
 Allow multiplayer
 Single player mode
 Score Board
@@ -31,7 +31,7 @@ Multiplayer over internet
 Interactive animation
 Multiplayer on same device
 
-##C# vs VB.NET
+## C# vs VB.NET
 C# and VB.NET are both primary Object-oriented programming languages used to program on the .NET Framework (A software framework developed by Microsoft). They are developed, managed, and supported by the same language development team at Microsoft. Eventually, they will be compiled to the same intermediate language (IL) and runs on the same .NET Framework runtime libraries.
 The primary differences between these two languages are:
 
