@@ -1,9 +1,12 @@
 ***Welcome to the Battleships wiki!***
-[[https://media.defense.gov/2015/May/05/2001060094/670/394/0/150501-F-UT482-002.JPG]]
+https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwin_tC5nbHWAhUCT7wKHQObAWEQjRwIBw&url=https%3A%2F%2Fphirafirestorm.wordpress.com%2F2012%2F05%2F10%2Fbattleship-2012-summary-a-few-side-comment-xd%2F&psig=AFQjCNFRWHMEWKdU5IsXUxWyrjVMV_aekA&ust=1505909818660369
 
 ## Team 
 Game Title: BattleShips
-Team Members: 
+Team Members:
+1.Vicky Lim chong 
+2. Aylwin 
+3.Md Shahrior Shawon Prio 
  
 
 ## Overview
