@@ -22,19 +22,6 @@ Hardware Requirements:
 2. Mouse
 3. Display
 
-## Competitive Analysis
-Single player mode
-Score Board
-Rank Board
-Multiplayer over internet
-Interactive animation
-Multiplayer on same device
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
 ## Overview
 The Battleships game is a classic arcade game, that first started by being a two player board game. In history of games, it's called the paper and pencil game, which dates back to the World War 1. Some gaming producers have introduced the game to the market as a pen and pencil game, then released to the market as a plastic board game by Milton Bradley in 1967.
 
