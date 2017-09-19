@@ -7,6 +7,45 @@ Team Members:
 1.Vicky Lim chong 
 2. Aylwin 
 3.Md Shahrior Shawon Prio 
+
+##Visual Statement
+For players who want to play a casual game during leisure time. 'Battleships' is an interactive and light PC game that allows player to interact and exercise their brain. Unlike other PC games, 'Battleships' does not require internet and can be installed and play with multiplayer across various platforms anytime and anywhere.
+
+##Technical Requirements
+The game is compatible with:
+(1) Windows
+(2) Mac OS
+(3) Linux
+
+Hardware Requirements:
+(1) Keyboard (minimum 640*480)
+(2) Mouse
+(3) Display
+
+##Competitive Analysis
+Allow multiplayer
+Single player mode
+Score Board
+Rank Board
+Multiplayer over internet
+Interactive animation
+Multiplayer on same device
+
+##C# vs VB.NET
+C# and VB.NET are both primary Object-oriented programming languages used to program on the .NET Framework (A software framework developed by Microsoft). They are developed, managed, and supported by the same language development team at Microsoft. Eventually, they will be compiled to the same intermediate language (IL) and runs on the same .NET Framework runtime libraries.
+The primary differences between these two languages are:
+
+(1) Different syntax.
+(2) Implementation of interfaces.
+(3) Declaration, raising and handling of events.
+
+Apart from that, both languages can be convert to one another using syntax converter below.
+(1) Telerik Code Converter 
+http://converter.telerik.com
+(2) DeveloperFusion
+http://www.developerfusion.com/tools/convert/vb-to-csharp/
+(3) Convert .NET (Visual Studio plug-in)
+https://marketplace.visualstudio.com/items?itemName=fishcodelib.ConvertNETBasedonNET45
  
 
 ## Overview
@@ -45,4 +84,3 @@ As soon as all of one player's ships have been sunk, the game ends.
 
 ### Battleship gameplay
 Here the Battleship gameplay screenshots between player A and player B :-
-
