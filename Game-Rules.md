@@ -1,3 +1,0 @@
-# Game Objective:
-
-The protest of Battleship is to attempt and sink the majority of the other player's before they sink the majority of your boats. The greater part of the other player's boats are some place on his/her board. You attempt and hit them by getting out the directions of one of the squares on the board. The other player additionally tries to hit your boats by getting out directions. Neither you nor the other player can see the other's board so you should endeavor to think about where they are. Each board in the physical amusement has two frameworks: the lower (even) segment for the player's boats and the upper part (vertical amid play) for recording the player's guesses.
