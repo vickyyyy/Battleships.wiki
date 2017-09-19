@@ -56,5 +56,13 @@ As soon as all of one player's ships have been sunk, the game ends.
 ![](wiki/image/test.jpg)
 ![](wiki/image/1.jpg)
 
+## User Interface
+1. SplashScreen: This a screen when first entering the Game. This screen normally contains the photo of the game and logo of the game company.
+2. Main menu: Main menu is the home screen of the game. This is where user chooses to enter the game. Main menu provides brief information of the user score and last played. It has play, about, instruction and settings button for user to enter. It decides the user action.
+3. Settings: It is here that users can adjust or mute the game sound. User can also change his or her name in the game. 
+4. Instruction: This page provides a guideline for users to getting started the game.
+5. Select Difficulty: User choose to enter the game and select the difficulty of the game they want to play with.
+6. Game play: User are inside the game state. User are currently interacting with the game. User may also choose to pause or exit during the game. 
+7. Scoreboard: After user has completed the game. The score and time played by the users will be record into a scoreboard. This allows user to check whether his or her gaming skill has improved time over time.
 ### Battleship gameplay
 Here the Battleship gameplay screenshots between player A and player B :-
