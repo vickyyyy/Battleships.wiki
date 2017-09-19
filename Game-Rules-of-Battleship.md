@@ -13,7 +13,7 @@ Once the speculating starts, the players may not move the boats.
 
 The 5 ships are: Carrier (possesses 5 spaces), Battleship (4), Cruiser (3), Submarine (3), and Destroyer (2).
 
-[[https://i1.wp.com/www.politicalgarbagechute.com/wp-content/uploads/2017/04/Trump_Battleship.jpg?resize=600%2C381]]
+[[https://ecdn.teacherspayteachers.com/thumbitem/Conjugate-AR-ER-IR-verbs-any-tense-Spanish-Battleship-Game-1456790595/original-552569-3.jpg]]
 
 
 # Playing The Game: 
