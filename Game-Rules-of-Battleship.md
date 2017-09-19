@@ -9,3 +9,11 @@ Every player puts the 5 delivers some place on their board. The boats must be se
 Once the speculating starts, the players may not move the boats. 
 
 The 5 ships are: Carrier (possesses 5 spaces), Battleship (4), Cruiser (3), Submarine (3), and Destroyer (2).
+
+# Playing The Game: 
+
+Player's alternate speculating by getting out the directions. The rival reacts with "hit" or "miss" as suitable. The two players should stamp their board with pegs: red for hit, white for miss. For instance, on the off chance that you get out F6 and your rival does not have any ship situated at F6, your adversary would react with "miss". You record the miss F6 by setting a white peg on the lower some portion of your board at F6. Your adversary records the miss by putting. 
+
+At the point when the greater part of the squares that one your boats possesses have been hit, the ship will be sunk. You ought to report "hit and sunk". In the physical amusement, a red peg is put on the best edge of the vertical board to show a sunk ship. 
+
+When every one of one player's boats have been sunk, the amusement closes.
