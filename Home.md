@@ -1,5 +1,5 @@
 ***Welcome to the Battleships wiki!***
-https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwin_tC5nbHWAhUCT7wKHQObAWEQjRwIBw&url=https%3A%2F%2Fphirafirestorm.wordpress.com%2F2012%2F05%2F10%2Fbattleship-2012-summary-a-few-side-comment-xd%2F&psig=AFQjCNFRWHMEWKdU5IsXUxWyrjVMV_aekA&ust=1505909818660369
+[[https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwin_tC5nbHWAhUCT7wKHQObAWEQjRwIBw&url=https%3A%2F%2Fphirafirestorm.wordpress.com%2F2012%2F05%2F10%2Fbattleship-2012-summary-a-few-side-comment-xd%2F&psig=AFQjCNFRWHMEWKdU5IsXUxWyrjVMV_aekA&ust=1505909818660369]]
 
 ## Team 
 Game Title: BattleShips
