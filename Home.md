@@ -4,7 +4,7 @@
 ## Team 
 Game Title: BattleShips
 Team Members:
-1. Vicky Lim chong 
+1. Vicky Lim Chung Yin 
 2. Aylwin 
 3. Md Shahrior Shawon Prio 
 
