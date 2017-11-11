@@ -7,6 +7,7 @@ Team Members:
 1. Vicky Lim Chung Yin 
 2. Aylwin 
 3. Md Shahrior Shawon Prio 
+4. Muhammad Abdurreza
 
 ## Visual Statement
 For players who want to play a casual game during leisure time. 'Battleships' is an interactive and light PC game that allows player to interact and exercise their brain. Unlike other PC games, 'Battleships' does not require internet and can be installed and play with multiplayer across various platforms anytime and anywhere.
